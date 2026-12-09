@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nama Kamu | Portofolio</title>
+    <meta name="description" content="Portofolio pribadi siswa RPL SMK." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="progress" id="progress"></div>
+
+    <!-- NAVBAR -->
+    <header class="nav" id="nav">
+      <a href="#home" class="logo">&lt;<span>NamaKamu</span>/&gt;</a>
+      <nav class="menu" id="menu">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Skill</a>
+        <a href="#projects">Proyek</a>
+        <a href="#journey">Perjalanan</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">
+          🌙
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Menu">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="hero-text">
+          <p class="hello">Halo, aku 👋</p>
+          <h1>Nama <span class="grad">Kamu</span></h1>
+          <p class="typing">
+            Aku seorang <span id="typed"></span><span class="caret">|</span>
+          </p>
+          <p class="lead">
+            Siswa kelas 12 jurusan Rekayasa Perangkat Lunak yang suka mengubah
+            ide jadi aplikasi nyata.
+          </p>
+          <div class="cta">
+            <a href="#projects" class="btn primary">Lihat Proyek</a>
+            <a href="#contact" class="btn ghost">Hubungi Aku</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="lanyard" id="lanyard">
+            <!-- Tali lanyard (digambar oleh script.js) -->
+            <svg class="strap" id="strapSvg" aria-hidden="true">
+              <path id="strapEdge" class="strap-edge" />
+              <path id="strapBody" class="strap-body" />
+              <text class="strap-text" dy="3.5">
+                <textPath href="#strapBody" startOffset="6">
+                  NAMA KAMU • RPL • SMK • NAMA KAMU • RPL • SMK • NAMA KAMU •
+                  RPL • SMK • NAMA KAMU • RPL • SMK •
+                </textPath>
+              </text>
+            </svg>
+
+            <!-- Kartu ID: seret untuk mengayun, klik untuk memutar -->
+            <div
+              class="id-card"
+              id="idCard"
+              tabindex="0"
+              role="button"
+              aria-label="Kartu ID. Klik atau tekan Enter untuk memutar kartu"
+            >
+              <div class="card-inner">
+                <!-- Sisi depan -->
+                <div class="face front">
+                  <div class="card-head">SMK NEGERI 1 • RPL</div>
+                  <!-- Ganti inisial dengan foto: <div class="photo"><img src="foto.jpg" alt="Foto Nama Kamu"></div> -->
+                  <div class="photo">NK</div>
+                  <h3 class="c-name">Nama Kamu</h3>
+                  <p class="c-role">Siswa RPL · Kelas XII</p>
+                  <div class="c-meta">
+                    <div><small>NIS</small><b>12345678</b></div>
+                    <div><small>Angkatan</small><b>2023</b></div>
+                  </div>
+                  <div class="barcode"></div>
+                </div>
+                <!-- Sisi belakang -->
+                <div class="face back">
+                  <h4>Hubungi Aku 👋</h4>
+                  <a
+                    href="https://github.com/usernamekamu"
+                    target="_blank"
+                    rel="noopener"
+                    >🐙 GitHub</a
+                  >
+                  <a
+                    href="https://instagram.com/usernamekamu"
+                    target="_blank"
+                    rel="noopener"
+                    >📸 Instagram</a
+                  >
+                  <a href="mailto:emailkamu@gmail.com">✉️ Email</a>
+                  <small>Klik kartu untuk memutar balik</small>
+                </div>
+              </div>
+              <div class="clip"></div>
+            </div>
+
+            <p class="hint" id="hint">
+              👆 Seret &amp; lempar kartunya · klik untuk memutar
+            </p>
+          </div>
+
+          <div class="chip c1">HTML</div>
+          <div class="chip c2">CSS</div>
+          <div class="chip c3">JS</div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <h2 class="title reveal">Tentang <span class="grad">Aku</span></h2>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>
+              Hai! Aku [Nama Lengkap], siswa kelas 12 di [Nama SMK] jurusan RPL.
+              Aku tertarik dengan [web development / mobile app / game / dll]
+              dan selalu penasaran dengan hal baru di dunia teknologi.
+            </p>
+            <p>
+              Di luar coding, aku suka [hobi: main game, nonton anime, musik,
+              olahraga]. Cita-citaku adalah [cita-cita kamu].
+            </p>
+            <div class="facts">
+              <span>📍 Bogor, Jawa Barat</span>
+              <span>🎓 SMK Kelas 12</span>
+              <span>💻 Jurusan RPL</span>
+            </div>
+          </div>
+          <div class="stats reveal">
+            <div class="stat">
+              <b data-count="5">0</b><small>Proyek selesai</small>
+            </div>
+            <div class="stat">
+              <b data-count="3">0</b><small>Bahasa dikuasai</small>
+            </div>
+            <div class="stat">
+              <b data-count="2">0</b><small>Sertifikat</small>
+            </div>
+            <div class="stat">
+              <b data-count="100">0</b><small>% semangat belajar</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section alt" id="skills">
+        <h2 class="title reveal">
+          Skill <span class="grad">& Teknologi</span>
+        </h2>
+        <div class="skills-grid">
+          <div class="bars reveal">
+            <div class="bar">
+              <div class="bar-head">
+                <span>HTML & CSS</span><span>85%</span>
+              </div>
+              <div class="track"><div class="fill" data-w="85"></div></div>
+            </div>
+            <div class="bar">
+              <div class="bar-head">
+                <span>JavaScript</span><span>70%</span>
+              </div>
+              <div class="track"><div class="fill" data-w="70"></div></div>
+            </div>
+            <div class="bar">
+              <div class="bar-head"><span>PHP</span><span>60%</span></div>
+              <div class="track"><div class="fill" data-w="60"></div></div>
+            </div>
+            <div class="bar">
+              <div class="bar-head"><span>MySQL</span><span>55%</span></div>
+              <div class="track"><div class="fill" data-w="55"></div></div>
+            </div>
+            <div class="bar">
+              <div class="bar-head">
+                <span>Git & GitHub</span><span>65%</span>
+              </div>
+              <div class="track"><div class="fill" data-w="65"></div></div>
+            </div>
+          </div>
+          <div class="tools reveal">
+            <h3>Tools favorit</h3>
+            <div class="tags">
+              <span>VS Code</span><span>Figma</span><span>Git</span
+              ><span>XAMPP</span><span>Laravel (belajar)</span><span>Canva</span
+              ><span>Postman</span><span>Linux</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <h2 class="title reveal">Proyek <span class="grad">Pilihan</span></h2>
+        <div class="filters reveal" id="filters">
+          <button class="active" data-filter="all">Semua</button>
+          <button data-filter="web">Web</button>
+          <button data-filter="mobile">Mobile</button>
+          <button data-filter="desktop">Desktop</button>
+        </div>
+        <div class="cards">
+          <article class="card reveal" data-cat="web">
+            <div class="thumb t1">🌐</div>
+            <h3>Website Sekolah</h3>
+            <p>
+              Deskripsi singkat proyekmu: apa tujuannya dan apa yang kamu buat.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="links"><a href="#">Demo</a><a href="#">Kode</a></div>
+          </article>
+          <article class="card reveal" data-cat="web">
+            <div class="thumb t2">🛒</div>
+            <h3>Toko Online Sederhana</h3>
+            <p>
+              Ceritakan fitur utamanya, misalnya keranjang belanja dan login.
+            </p>
+            <div class="tags"><span>PHP</span><span>MySQL</span></div>
+            <div class="links"><a href="#">Demo</a><a href="#">Kode</a></div>
+          </article>
+          <article class="card reveal" data-cat="mobile">
+            <div class="thumb t3">📱</div>
+            <h3>Aplikasi Catatan</h3>
+            <p>Aplikasi catatan harian dengan tampilan yang simpel dan rapi.</p>
+            <div class="tags"><span>Flutter</span><span>Dart</span></div>
+            <div class="links"><a href="#">Demo</a><a href="#">Kode</a></div>
+          </article>
+          <article class="card reveal" data-cat="desktop">
+            <div class="thumb t4">🖥️</div>
+            <h3>Aplikasi Kasir</h3>
+            <p>Program kasir untuk tugas UKK dengan laporan penjualan.</p>
+            <div class="tags"><span>Java</span><span>MySQL</span></div>
+            <div class="links"><a href="#">Demo</a><a href="#">Kode</a></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- JOURNEY -->
+      <section class="section alt" id="journey">
+        <h2 class="title reveal">
+          Perjalanan <span class="grad">Belajarku</span>
+        </h2>
+        <div class="timeline">
+          <div class="t-item reveal">
+            <span class="dot"></span><small>2023</small>
+            <h3>Masuk SMK jurusan RPL</h3>
+            <p>Mulai kenal dasar pemrograman dan logika.</p>
+          </div>
+          <div class="t-item reveal">
+            <span class="dot"></span><small>2024</small>
+            <h3>Belajar web & database</h3>
+            <p>Membuat website pertama dengan HTML, CSS, dan PHP.</p>
+          </div>
+          <div class="t-item reveal">
+            <span class="dot"></span><small>2025</small>
+            <h3>Praktik Kerja Lapangan (PKL)</h3>
+            <p>Pengalaman kerja di [nama perusahaan] sebagai [posisi].</p>
+          </div>
+          <div class="t-item reveal">
+            <span class="dot"></span><small>2026</small>
+            <h3>Kelas 12 & persiapan lulus</h3>
+            <p>Fokus UKK, portofolio, dan menentukan langkah setelah lulus.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <h2 class="title reveal">Yuk <span class="grad">Ngobrol</span></h2>
+        <div class="contact-grid">
+          <div class="reveal">
+            <p>
+              Punya ide, tawaran proyek, atau sekadar ingin menyapa? Kirim pesan
+              lewat form ini atau lewat media sosial.
+            </p>
+            <ul class="socials">
+              <li>
+                <a
+                  href="https://github.com/usernamekamu"
+                  target="_blank"
+                  rel="noopener"
+                  >🐙 GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com/usernamekamu"
+                  target="_blank"
+                  rel="noopener"
+                  >📸 Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com/in/usernamekamu"
+                  target="_blank"
+                  rel="noopener"
+                  >💼 LinkedIn</a
+                >
+              </li>
+              <li>
+                <a href="mailto:emailkamu@gmail.com">✉️ emailkamu@gmail.com</a>
+              </li>
+            </ul>
+          </div>
+          <form class="form reveal" id="form">
+            <input type="text" id="fName" placeholder="Nama kamu" required />
+            <input type="email" id="fEmail" placeholder="Email kamu" required />
+            <textarea
+              id="fMsg"
+              rows="5"
+              placeholder="Tulis pesanmu di sini..."
+              required
+            ></textarea>
+            <button class="btn primary" type="submit">Kirim Pesan 🚀</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Dibuat dengan ☕ dan semangat oleh <b>Nama Kamu</b> ©
+        <span id="year"></span>
+      </p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
